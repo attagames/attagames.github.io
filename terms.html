@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Terms & Conditions | Atta Games</title>
+  <title>Terms &amp; Conditions | Atta Games</title>
   <meta name="description" content="Terms and Conditions for Atta Games Teknoloji Anonim Şirketi mobile games." />
   <meta name="robots" content="index,follow" />
   <link rel="icon" href="/favicon.ico" />
@@ -55,19 +55,20 @@
       display:flex;
       gap:12px;
       align-items:center;
-      min-width: 0;
+      min-width:0;
     }
 
     .logo{
       width:44px;
       height:44px;
       border-radius:14px;
-      background: linear-gradient(135deg, rgba(178,31,31,.95), rgba(139,26,26,.7));
-      box-shadow: 0 12px 26px rgba(178,31,31,.22);
+      background:linear-gradient(135deg, rgba(178,31,31,.95), rgba(139,26,26,.7));
+      box-shadow:0 12px 26px rgba(178,31,31,.22);
       display:grid;
       place-items:center;
       flex:0 0 auto;
     }
+
     .logo span{
       font-weight:800;
       letter-spacing:.5px;
@@ -82,6 +83,7 @@
       overflow:hidden;
       text-overflow:ellipsis;
     }
+
     .brand p{
       margin:0;
       color:var(--muted);
@@ -97,13 +99,17 @@
 
     .pill{
       border:1px solid var(--line);
-      background: rgba(255,255,255,.03);
+      background:rgba(255,255,255,.03);
       padding:10px 12px;
       border-radius:999px;
       font-size:12px;
       color:var(--muted);
     }
-    .pill strong{color:var(--text); font-weight:700}
+
+    .pill strong{
+      color:var(--text);
+      font-weight:700;
+    }
 
     .card{
       background:var(--card);
@@ -116,13 +122,15 @@
     .hero{
       padding:22px 22px 16px;
       border-bottom:1px solid var(--line);
-      background: linear-gradient(180deg, rgba(255,255,255,.03), transparent);
+      background:linear-gradient(180deg, rgba(255,255,255,.03), transparent);
     }
+
     .hero h2{
       margin:0 0 6px;
       font-size:22px;
       letter-spacing:.2px;
     }
+
     .hero .sub{
       margin:0;
       color:var(--muted);
@@ -138,8 +146,9 @@
       padding:14px 14px;
       border:1px dashed rgba(255,255,255,.18);
       border-radius:14px;
-      background: rgba(0,0,0,.15);
+      background:rgba(0,0,0,.15);
     }
+
     .toc-title{
       margin:0 0 8px;
       font-size:12px;
@@ -147,44 +156,58 @@
       text-transform:uppercase;
       color:var(--muted);
     }
+
     .toc ol{
       margin:0;
       padding-left:18px;
       color:var(--muted);
       font-size:13px;
     }
+
     .toc a{
       color:var(--text);
       text-decoration:underline;
-      text-decoration-color: rgba(178,31,31,.55);
-      text-underline-offset: 3px;
+      text-decoration-color:rgba(178,31,31,.55);
+      text-underline-offset:3px;
     }
 
     section{
       padding:16px 0;
       border-top:1px solid var(--line);
     }
-    section:first-of-type{border-top:none; padding-top:6px}
+
+    section:first-of-type{
+      border-top:none;
+      padding-top:6px;
+    }
+
     h3{
       margin:0 0 8px;
       font-size:16px;
       letter-spacing:.2px;
     }
-    p{margin:0 0 10px; color:var(--muted)}
+
+    p{
+      margin:0 0 10px;
+      color:var(--muted);
+    }
+
     ul{
       margin:10px 0 0;
       padding-left:18px;
       color:var(--muted);
     }
+
     li{margin:6px 0}
+
     code{
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      font-size: 12px;
-      padding: 2px 6px;
-      border-radius: 8px;
-      background: rgba(0,0,0,.25);
-      border: 1px solid rgba(255,255,255,.10);
-      color: var(--text);
+      font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size:12px;
+      padding:2px 6px;
+      border-radius:8px;
+      background:rgba(0,0,0,.25);
+      border:1px solid rgba(255,255,255,.10);
+      color:var(--text);
     }
 
     .footer{
@@ -213,39 +236,58 @@
       padding:10px 12px;
       border-radius:12px;
       border:1px solid var(--line);
-      background: rgba(255,255,255,.03);
-      color: var(--text);
+      background:rgba(255,255,255,.03);
+      color:var(--text);
       font-size:12px;
     }
-    .btn:hover{border-color: rgba(178,31,31,.55)}
-    .dot{
-      width:8px; height:8px; border-radius:99px;
-      background: var(--brand);
-      box-shadow: 0 0 0 4px rgba(178,31,31,.15);
+
+    .btn:hover{
+      border-color:rgba(178,31,31,.55);
     }
 
-    @media (max-width: 520px){
+    .dot{
+      width:8px;
+      height:8px;
+      border-radius:99px;
+      background:var(--brand);
+      box-shadow:0 0 0 4px rgba(178,31,31,.15);
+    }
+
+    @media (max-width:520px){
       .hero h2{font-size:20px}
-      header{flex-direction:column; align-items:flex-start}
+      header{
+        flex-direction:column;
+        align-items:flex-start;
+      }
       .top-actions{width:100%}
       .pill{flex:1}
     }
 
     @media print{
       body{background:#fff; color:#000}
-      .card, .toc, .pill, .btn, .logo{box-shadow:none}
+      .card, .toc, .pill, .btn, .logo{
+        box-shadow:none;
+      }
       .card{border:1px solid #ddd}
       a{text-decoration:underline}
       .hero{background:none}
+      p, ul, .toc ol, .toc-title,
+      .footer, .hero .sub, .brand p,
+      .pill, .pill strong, .toc a,
+      .btn, code{
+        color:#000;
+      }
     }
   </style>
 </head>
 
-<body>
+<body id="top">
   <div class="wrap">
     <header>
       <div class="brand">
-        <div class="logo" aria-hidden="true"><span>ATTA</span></div>
+        <div class="logo" aria-hidden="true">
+          <span>ATTA</span>
+        </div>
         <div style="min-width:0">
           <h1>Atta Games Teknoloji Anonim Şirketi</h1>
           <p>Mobile Games — Terms &amp; Conditions</p>
@@ -254,7 +296,8 @@
 
       <div class="top-actions">
         <div class="pill" title="Last updated">
-          <strong>Last Updated:</strong> <span id="lastUpdated">2026-01-22</span>
+          <strong>Last Updated:</strong>
+          <span id="lastUpdated">2026-12-03</span>
         </div>
       </div>
     </header>
@@ -263,9 +306,15 @@
       <div class="hero">
         <h2>Terms &amp; Conditions</h2>
         <p class="sub">
-          Welcome to the mobile games by Atta Games Teknoloji Anonim Şirketi. By downloading, installing,
-          or playing our games (<strong>Card Flow</strong>, <strong>Number Attack</strong>, <strong>Focus Force: 3D Challenge</strong>),
-          you agree to these Terms and Conditions. If you do not agree, please do not use our games.
+          Welcome to the mobile games published by
+          Atta Games Teknoloji Anonim Şirketi
+          ("ATTA Games", "we", "us", or "our").
+          These Terms and Conditions govern your use
+          of all current and future mobile games
+          and related digital content published by
+          ATTA Games, collectively referred to as
+          the "Games", unless separate terms are
+          expressly provided for a specific Game.
         </p>
       </div>
 
@@ -274,14 +323,17 @@
           <p class="toc-title">On this page</p>
           <ol>
             <li><a href="#acceptance">Acceptance of Terms</a></li>
+            <li><a href="#trader">Trader Status and Business Information</a></li>
             <li><a href="#license">License</a></li>
             <li><a href="#conduct">User Conduct</a></li>
-            <li><a href="#iap">In-App Purchases</a></li>
+            <li><a href="#iap">In-App Purchases, Subscriptions, and Refunds</a></li>
+            <li><a href="#consumer-rights">Consumer Rights in the EEA and UK</a></li>
             <li><a href="#ip">Intellectual Property</a></li>
-            <li><a href="#privacy">Privacy</a></li>
-            <li><a href="#termination">Termination</a></li>
+            <li><a href="#privacy">Privacy and Third-Party Services</a></li>
+            <li><a href="#termination">Suspension and Termination</a></li>
             <li><a href="#liability">Limitation of Liability</a></li>
             <li><a href="#updates">Updates and Changes</a></li>
+            <li><a href="#disputes">Complaints, Applicable Law, and Disputes</a></li>
             <li><a href="#contact">Contact Information</a></li>
           </ol>
         </nav>
@@ -289,95 +341,511 @@
         <section id="acceptance">
           <h3>1. Acceptance of Terms</h3>
           <p>
-            These Terms govern your access to and use of our games. By using any of our games,
-            you accept these Terms and our Privacy Policy.
+            These Terms govern your access to and use
+            of all Games published by ATTA Games.
+            By downloading, installing, accessing,
+            or playing our Games, you agree to
+            these Terms to the extent permitted
+            by applicable law.
+          </p>
+          <p>
+            If you do not agree to these Terms,
+            please do not use our Games. Your use
+            of the Games may also be subject to
+            the applicable terms of the app store
+            or distribution platform through which
+            you obtained them.
+          </p>
+          <p>
+            Nothing in these Terms limits or
+            excludes any rights that cannot
+            legally be waived.
+          </p>
+        </section>
+
+        <section id="trader">
+          <h3>2. Trader Status and Business Information</h3>
+          <p>
+            ATTA Games is a commercial game
+            developer and publisher operating as
+            Atta Games Teknoloji Anonim Şirketi,
+            a company established in Türkiye.
+          </p>
+          <p>
+            ATTA Games acts as a
+            <strong>trader</strong> in relation to
+            the commercial distribution of its
+            Games for the purposes of applicable
+            consumer protection laws in the
+            European Economic Area (EEA) and
+            the United Kingdom (UK).
+          </p>
+          <p>
+            We are committed to offering products
+            and services in accordance with
+            applicable laws and consumer
+            protection requirements.
+          </p>
+          <p>
+            Our business contact information
+            is provided in Section 13 below.
+            Where a transaction is conducted
+            through an app store, the applicable
+            checkout information identifies
+            the relevant transaction terms
+            and payment arrangements.
           </p>
         </section>
 
         <section id="license">
-          <h3>2. License</h3>
+          <h3>3. License</h3>
           <p>
-            Atta Games grants you a limited, non-exclusive, non-transferable, revocable license to play our games
-            for personal, non-commercial use. You may not distribute, modify, or reverse-engineer any part of our games.
+            Subject to these Terms and applicable
+            law, ATTA Games grants you a limited,
+            personal, non-exclusive, and
+            non-transferable license to download
+            and play our Games for lawful,
+            non-commercial entertainment purposes.
+          </p>
+          <p>
+            This license does not transfer
+            ownership of any intellectual
+            property rights.
+          </p>
+          <p>
+            You may not copy, distribute, sell,
+            modify, or reverse-engineer any part
+            of our Games, except where expressly
+            permitted by applicable law or
+            authorized by ATTA Games.
           </p>
         </section>
 
         <section id="conduct">
-          <h3>3. User Conduct</h3>
+          <h3>4. User Conduct</h3>
           <p>You agree not to:</p>
           <ul>
-            <li>Use cheats, bots, exploits, or unauthorized software to manipulate the game.</li>
-            <li>Harass, abuse, or disrupt the experience of other players.</li>
-            <li>Violate any applicable local, national, or international laws while using our games.</li>
+            <li>
+              Use cheats, bots, exploits, or
+              unauthorized software to manipulate
+              gameplay or interfere with other users.
+            </li>
+            <li>
+              Harass, abuse, or disrupt the
+              experience of other players.
+            </li>
+            <li>
+              Interfere with the security,
+              integrity, or normal operation
+              of our Games.
+            </li>
+            <li>
+              Use our Games for unlawful purposes
+              or violate applicable local,
+              national, or international laws.
+            </li>
           </ul>
+          <p style="margin-top:10px">
+            We may take proportionate measures
+            against conduct that violates these
+            Terms, subject to applicable law
+            and consumer rights.
+          </p>
         </section>
 
         <section id="iap">
-          <h3>4. In-App Purchases</h3>
+          <h3>5. In-App Purchases, Subscriptions, and Refunds</h3>
           <p>
-            Some of our games offer in-app purchases. These transactions are processed through Google Play, and we do not
-            store any payment details. All purchases are final and non-refundable unless required by law.
+            Some of our Games may offer optional
+            in-app purchases, subscriptions,
+            or other paid digital content.
+          </p>
+          <p>
+            Where available, applicable prices,
+            key features, and relevant purchase
+            conditions will be presented before
+            you complete a transaction.
+          </p>
+          <p>
+            Purchases made through Google Play,
+            the Apple App Store, or another
+            authorized distribution platform
+            are subject to the applicable
+            payment and account-management
+            procedures of that platform.
+          </p>
+          <p>
+            <strong>Refunds and statutory remedies
+            are not automatically excluded.</strong>
+            You may be entitled to a refund,
+            repair, replacement, price reduction,
+            or other remedy under applicable
+            consumer protection law.
+          </p>
+          <p>
+            Refund requests may be submitted
+            through the relevant app store's
+            purchase-support or refund process.
+            You may also contact ATTA Games using
+            the contact details provided below.
+          </p>
+          <p>
+            App store policies do not remove
+            mandatory legal rights or remedies
+            available to consumers against
+            the responsible trader.
+          </p>
+          <p>
+            Where a Game offers a recurring
+            subscription, applicable prices,
+            billing intervals, renewal conditions,
+            and cancellation instructions will
+            be disclosed during the purchase process.
+          </p>
+          <p>
+            Subscriptions managed by an app store
+            can generally be managed or cancelled
+            through that store's subscription
+            settings. Uninstalling a Game does
+            not automatically cancel an active
+            subscription.
+          </p>
+        </section>
+
+        <section id="consumer-rights">
+          <h3>6. Consumer Rights in the EEA and UK</h3>
+          <p>
+            <strong>Your statutory consumer rights
+            remain in force.</strong>
+          </p>
+          <p>
+            Nothing in these Terms excludes,
+            restricts, or replaces mandatory
+            consumer rights and remedies
+            available under applicable laws
+            in the European Economic Area
+            or the United Kingdom.
+          </p>
+          <p>
+            Consumers in the EEA may be entitled
+            to digital content and digital services
+            that conform to the contract, including
+            necessary updates and applicable
+            remedies where the content or service
+            does not conform to the contract.
+          </p>
+          <p>
+            Such remedies may include bringing
+            the digital content or service into
+            conformity, a proportionate price
+            reduction, or termination of the
+            contract and reimbursement,
+            where legally available.
+          </p>
+          <p>
+            Consumers in the United Kingdom
+            may have statutory rights where
+            digital content is not of satisfactory
+            quality, fit for purpose, or as
+            described, including repair,
+            replacement, a price reduction,
+            or a refund where legally available.
+          </p>
+          <p>
+            <strong>Right of Withdrawal:</strong>
+            For qualifying distance contracts,
+            consumers in the EEA and UK may
+            have a 14-day withdrawal or
+            cancellation right, subject to
+            applicable legal conditions
+            and exceptions.
+          </p>
+          <p>
+            For digital content supplied without
+            a tangible medium, this right may
+            be lost once supply begins only
+            when all applicable legal conditions
+            have been satisfied, including
+            any required prior express consent,
+            acknowledgment of the loss of the
+            withdrawal right, and confirmation
+            of the contract.
+          </p>
+          <p>
+            Acceptance of these Terms alone
+            does not constitute a waiver
+            of any statutory withdrawal
+            or cancellation right.
+          </p>
+          <p>
+            To exercise an applicable withdrawal
+            right, you may inform the responsible
+            trader of your decision through a
+            clear statement within the applicable
+            withdrawal period, using the contact
+            information below or the relevant
+            app store's cancellation process.
+          </p>
+          <p>
+            Where a withdrawal right is validly
+            exercised, reimbursement will be
+            provided in accordance with applicable
+            law and within the legally required
+            time limits.
+          </p>
+          <p>
+            The scope and exercise of these
+            rights depend on applicable law,
+            the relevant product or service,
+            and the circumstances of the
+            transaction.
           </p>
         </section>
 
         <section id="ip">
-          <h3>5. Intellectual Property</h3>
+          <h3>7. Intellectual Property</h3>
           <p>
-            All content, including but not limited to graphics, game mechanics, and trademarks, are owned by Atta Games.
-            Unauthorized use of our intellectual property is prohibited.
+            Our Games and their content,
+            including software, artwork,
+            graphics, audio, names, logos,
+            and other protected materials,
+            are owned by ATTA Games or used
+            under license from their respective
+            rights holders.
+          </p>
+          <p>
+            All rights not expressly granted
+            to you are reserved, subject to
+            applicable law and third-party rights.
           </p>
         </section>
 
         <section id="privacy">
-          <h3>6. Privacy</h3>
+          <h3>8. Privacy and Third-Party Services</h3>
           <p>
-            We respect user privacy and comply with Google Play policies. For details on data collection and processing,
-            please refer to our Privacy Policy.
+            Information about how we collect,
+            use, and process personal data
+            is provided in our Privacy Policy.
+          </p>
+          <p>
+            <a class="btn" href="https://atta.games/privacy/">
+              <span class="dot" aria-hidden="true"></span>
+              <span>Privacy Policy</span>
+            </a>
+          </p>
+          <p>
+            Our Games may use app store
+            functionality, advertising,
+            analytics, or other third-party
+            services where applicable.
+          </p>
+          <p>
+            Third-party service providers may
+            have their own terms and privacy
+            policies. Please review the
+            information provided in the
+            relevant Game and its store listing.
+          </p>
+          <p>
+            Nothing in these Terms reduces
+            your rights under applicable
+            data protection laws.
           </p>
         </section>
 
         <section id="termination">
-          <h3>7. Termination</h3>
+          <h3>9. Suspension and Termination</h3>
           <p>
-            We reserve the right to terminate or suspend your access to our games at any time for violating these Terms
-            or engaging in harmful behavior.
+            ATTA Games may suspend or restrict
+            access to a Game where reasonably
+            necessary to address a serious
+            violation of these Terms, protect
+            users or systems, prevent unlawful
+            activity, or comply with legal
+            obligations.
+          </p>
+          <p>
+            Where appropriate and practicable,
+            we will provide relevant notice
+            regarding such measures.
+          </p>
+          <p>
+            Any suspension or termination
+            will be subject to applicable law
+            and will not remove accrued
+            statutory consumer rights,
+            refund entitlements, or
+            other mandatory legal remedies.
           </p>
         </section>
 
         <section id="liability">
-          <h3>8. Limitation of Liability</h3>
+          <h3>10. Limitation of Liability</h3>
           <p>
-            Atta Games shall not be liable for any direct, indirect, incidental, or consequential damages resulting from
-            your use of our games.
+            We aim to provide functional and
+            enjoyable Games. However, we cannot
+            guarantee that every Game will
+            always operate without interruption
+            or minor technical errors.
+          </p>
+          <p>
+            To the extent permitted by
+            applicable law, ATTA Games is
+            not responsible for losses that
+            are not a foreseeable consequence
+            of our breach of contract or
+            failure to exercise reasonable care.
+          </p>
+          <p>
+            <strong>
+              Nothing in these Terms limits
+              or excludes liability where
+              doing so would be unlawful.
+            </strong>
+          </p>
+          <p>
+            This includes liability for fraud
+            or fraudulent misrepresentation,
+            death or personal injury caused
+            by negligence where applicable,
+            and any liability arising from
+            mandatory statutory consumer rights
+            that cannot legally be excluded
+            or restricted.
+          </p>
+          <p>
+            Consumers retain all applicable
+            legal rights and remedies that
+            cannot be restricted by contract.
           </p>
         </section>
 
         <section id="updates">
-          <h3>9. Updates and Changes</h3>
+          <h3>11. Updates and Changes</h3>
           <p>
-            We may update these Terms from time to time. Continued use of our games after updates means acceptance of the new Terms.
+            ATTA Games may update, maintain,
+            or modify its Games to improve
+            functionality, security, performance,
+            or legal compliance.
+          </p>
+          <p>
+            We will provide updates required
+            by applicable consumer protection
+            laws.
+          </p>
+          <p>
+            Where modifications to digital
+            content or services materially
+            affect consumers, we will comply
+            with applicable legal requirements
+            concerning valid reasons, notice,
+            additional costs, and any available
+            termination or reimbursement rights.
+          </p>
+          <p>
+            We may revise these Terms from
+            time to time. Where changes are
+            material, we will provide reasonable
+            notice where required by law.
+          </p>
+          <p>
+            Changes will not retroactively
+            remove statutory consumer rights
+            or remedies relating to previous
+            purchases.
+          </p>
+          <p>
+            The "Last Updated" date displayed
+            at the top of this page indicates
+            the revision date of these Terms.
+          </p>
+        </section>
+
+        <section id="disputes">
+          <h3>12. Complaints, Applicable Law, and Disputes</h3>
+          <p>
+            If you have a question, complaint,
+            or consumer rights request regarding
+            our Games, you may contact ATTA Games
+            using the information provided
+            in Section 13.
+          </p>
+          <p>
+            Where a purchase was made through
+            an app store, the relevant platform
+            may also provide transaction-support
+            and refund channels.
+          </p>
+          <p>
+            Any dispute arising from these
+            Terms is subject to the applicable
+            laws and jurisdiction rules
+            governing the relevant contract.
+          </p>
+          <p>
+            Nothing in these Terms deprives
+            consumers in the EEA or UK of
+            mandatory protections available
+            under applicable consumer laws,
+            access to competent courts,
+            or legally available complaint
+            and dispute-resolution mechanisms.
           </p>
         </section>
 
         <section id="contact">
-          <h3>10. Contact Information</h3>
-          <p>For any questions regarding these Terms, you can contact us.</p>
+          <h3>13. Contact Information</h3>
           <p>
-            Contact Information: <a class="btn" href="mailto:terms@atta.games"><span class="dot" aria-hidden="true"></span><span><code>terms@atta.games</code></span></a>
+            For questions regarding these Terms,
+            consumer rights, withdrawal requests,
+            or complaints, please contact us.
           </p>
-          <p style="margin-top:10px; color:var(--muted)">
+          <p>
+            <strong>Business / Trader:</strong><br />
             Atta Games Teknoloji Anonim Şirketi
+          </p>
+          <p>
+            <strong>Business Address:</strong><br />
+            Antalya OSB Teknopark,
+            AOSB 3. Kısım Mahallesi,
+            40. Cadde, No: 4/315,
+            Döşemealtı, Antalya 07190, Türkiye
+          </p>
+          <p>
+            <strong>Telephone:</strong>
+            <a href="tel:+908502422882">
+              +90 (850) 242 28 82
+            </a>
+          </p>
+          <p>
+            <strong>Email:</strong>
+            <a class="btn" href="mailto:terms@atta.games">
+              <span class="dot" aria-hidden="true"></span>
+              <span><code>terms@atta.games</code></span>
+            </a>
+          </p>
+          <p>
+            <strong>Website:</strong>
+            <a href="https://atta.games/">
+              https://atta.games/
+            </a>
           </p>
         </section>
 
         <div class="footer" role="contentinfo">
           <div class="contact">
-            <span>© <span id="year"></span> Atta Games</span>
+            <span>
+              &copy; <span id="year"></span> Atta Games
+            </span>
             <span aria-hidden="true">•</span>
-            <a class="btn" href="/" title="Back to home">Home</a>
+            <a class="btn" href="/" title="Back to home">
+              Home
+            </a>
           </div>
           <div>
-            <a class="btn" href="#top" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;">Back to top</a>
+            <a class="btn" href="#top" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;">
+              Back to top
+            </a>
           </div>
         </div>
       </div>
@@ -385,18 +853,9 @@
   </div>
 
   <script>
-    // Lightweight defaults for GitHub Pages
     (function () {
       const y = new Date().getFullYear();
       document.getElementById("year").textContent = y;
-
-      // If you prefer manual control, delete this block and keep the static text above.
-      // Set default "Last Updated" to today's date at build/runtime.
-      const pad = (n) => String(n).padStart(2, "0");
-      const now = new Date();
-      const iso = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
-      const el = document.getElementById("lastUpdated");
-      if (el && !el.dataset.locked) el.textContent = iso;
     })();
   </script>
 </body>
